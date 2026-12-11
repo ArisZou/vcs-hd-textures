@@ -1,0 +1,14 @@
+.env
+.venv/
+__pycache__/
+tmp/
+dumps/
+replacements/
+*.iso
+*.dds
+*.png
+*.tar.zst
+*.zip
+!docs/screenshots/*.jpg
+!docs/screenshots/*.webp
+!docs/screenshots/*.png
