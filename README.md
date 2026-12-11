@@ -44,3 +44,8 @@ Grab the latest `.zip` archive from the **[Releases](../../releases)** page.
 - **Unfiltered edge cases:** Heuristic exclusion filters are disabled in this build so rendering edge cases can be tracked and addressed in code; occasional HUD/minimap, additive particle, or thin alpha-cutout quirks may appear.
 - **No mipmaps yet:** Minor shimmering may appear on distant high-contrast textures until mipmap generation is added.
 - **Vanilla terrain UV stretching:** Certain perimeter lawns (such as behind Hyman Memorial Stadium) have stretched UV coordinates baked into the PS2 map geometry and cannot be fixed by textures alone.
+
+## License & Disclaimer
+
+- **Scripts & Documentation:** Licensed under the [GNU General Public License v3.0](LICENSE).
+- **Texture Pack Assets:** Unofficial, non-commercial fan project for *Grand Theft Auto: Vice City Stories* (PS2, `SLUS-21590`). No original game executables, ISOs, or unedited Rockstar Games files are included; users must supply their own legal copy of the game. All original trademarks and copyrights belong to their respective owners.
